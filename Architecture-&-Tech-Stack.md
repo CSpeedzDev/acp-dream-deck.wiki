@@ -24,6 +24,7 @@
 | :--- | :--- |
 | **GitHub** | Version Control, Project Board (Kanban), Wiki (Doku). |
 | **Figma** | Schnelles Mockup / Wireframing für die UI Flows. |
+| **Lovable** | MVP "Prototype", Zieldarstellung Frontend (inkrement 1) & Entwicklungsvorgabe (inkrement 2) |
 | **IDE** | VS Code / Android Studio. |
 | **AI Support** | GitHub Copilot / ChatGPT für Boilerplate-Code und Refactoring (Effizienzsteigerung). |
 
