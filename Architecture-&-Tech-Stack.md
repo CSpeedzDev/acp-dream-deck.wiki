@@ -6,9 +6,9 @@
 ## 📱 Frontend (Mobile App)
 *Ziel: Schnelle Entwicklung, Cross-Platform Fähigkeit, native Performance für Gesten (Swiping).*
 
-*   **Framework:** [Hier entscheiden: z.B. Flutter oder React Native]
+*   **Framework:** Flutter 🐦
     *   *Begründung:* Ermöglicht Entwicklung für iOS/Android mit einer Codebase. Viele vorgefertigte UI-Komponenten (Cards, Buttons).
-*   **Sprache:** [Dart (bei Flutter) / TypeScript (bei React Native)]
+*   **Sprache:** Dart 🎯
 
 ## 💾 Data Persistence (Local First)
 *Ziel: Kein Backend-Aufwand, Datenschutz (Daten bleiben beim User), Offline-First.*
