@@ -56,7 +56,7 @@ lib/
 │   └── dream_card.dart          # Die swipebare Karte
 └── theme/                       # Design System
     └── app_theme.dart           # Global Styles & Gradients
-```text
+```
 
 ## 🛠 Tools & Workflow (Final)
 
