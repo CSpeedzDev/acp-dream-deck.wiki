@@ -4,7 +4,6 @@
 > **Status:** ✅ Abgeschlossen (Ready for Review).
 
 ## Allgemein
-*   **Design:** Die App unterstützt vollständig **Light- und Dark-Mode**. Dabei wird initial die Systemeinstellung verwendet, kann aber über die Einstellungen überschrieben werden.
 *   **Persistenz:** Alle Daten werden lokal in einer Hive-Datenbank gespeichert (Offline-First).
 *   **Navigation:** Bottom-Navigation-Bar für schnellen Wechsel zwischen den Hauptbereichen (Home/Shuffle, Dreams, Categories, Settings).
 
