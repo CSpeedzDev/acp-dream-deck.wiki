@@ -2,7 +2,7 @@
 
 > **Ziel:** Vollständige Implementierung aller Core-Features und der priorisierten "Nice-to-Haves".
 > **Status:** ✅ Abgeschlossen (Ready for Review).
-> **Zeitraum:** Restliche 30-35 Stunden
+> **Zeitraum:** Restliche 30-35 Stunden.
 
 ## Allgemein
 *   **Persistenz:** Alle Daten werden lokal in einer Hive-Datenbank gespeichert (Offline-First).
