@@ -10,7 +10,7 @@ Basierend auf den validierten Ergebnissen und dem Klick-Prototyp aus Inkrement 1
 
 1.  **User Stories:** Die im Backlog festgelegten und priorisierten User Stories dienten als direkte Vorgaben für die Entwicklung.
 2.  **Entwicklung:** Die Umsetzung der App erfolgte in Flutter. Der zuvor erstellte KI-Mockup (Lovable) diente dabei als visuelle Vorlage. Die komplexe Logik (State Management, Datenbankinteraktion, Shuffle-Algorithmen) wurde maßgeblich mit Unterstützung von Pair-Programming-KIs (Claude Sonnet 4.5 & GitHub Copilot) implementiert.
-3.  **Finalisierung:** Abschluss der Deployment-Vorbereitung (Produktions-Builds, ggf. App-Store-Artefakte) und vollständige Ausarbeitung der Dokumentation im GitHub Wiki.
+3.  **Finalisierung:** Abschluss der Deployment-Vorbereitung (App-Installationspakete, Simulationsumgebungen) und vollständige Ausarbeitung der Dokumentation im GitHub Wiki.
 
 ---
 
