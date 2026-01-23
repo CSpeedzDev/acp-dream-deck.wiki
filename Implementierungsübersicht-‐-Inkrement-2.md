@@ -26,6 +26,7 @@ Basierend auf den validierten Ergebnissen und dem Klick-Prototyp aus Inkrement 1
     *   **Sicherheitsabfragen:** Vor destruktiven Aktionen (z.B. endgültiges Löschen eines Traums) werden Bestätigungsdialoge angezeigt.
 
 ### Aspirationen (Träume)
+Die Hauptkomponente in Form von Karten. 
 Es gibt einen dedizierten Tab ("Dreams"), in dem alle erfassten Aspirationen übersichtlich verwaltet werden können.
 
 **Aspirationen haben folgende Eigenschaften:**
@@ -34,10 +35,10 @@ Es gibt einen dedizierten Tab ("Dreams"), in dem alle erfassten Aspirationen üb
 *   **Erster Schritt:** Ein definierbarer Mini-Step (speziell für Persona "Alex"), um die Hürde für den Einstieg in die Umsetzung zu senken.
 *   **Kategorie:** Zuordnung zu einer Standard- oder einer benutzerdefinierten Kategorie.
 *   **Status:** Anzeige des aktuellen Zustands (Aktiv, Erledigt, Zurückgestellt).
-
-**Zusätzliche Funktionen:**
+**Funktionen:**
 *   Aspirationen können über einen "Quick Add"-Button (Floating Action Button) in unter 5 Sekunden erstellt werden.
-*   Swipe-Gesten in der Listenansicht erlauben ein schnelles Löschen oder Bearbeiten der Einträge.
+*   Aspirationen können angeklickt werden, um eine Detailansicht mit weiteren Informationen anzuzeigen sowie ein vollständigen Löschen zu ermöglichen.
+*   Aspirationen können über Swipe-Gesten markiert werden.
 
 ### Der Shuffle (Home Screen)
 Das Herzstück der App. Ein intelligenter Algorithmus wählt zufällig eine *aktive* Aspiration aus dem Pool aus und präsentiert diese dem Nutzer als interaktive Karte.
