@@ -26,7 +26,7 @@
 | **Figma** | Schnelles Mockup / Wireframing für die UI Flows. |
 | **Lovable** | MVP "Prototype", Zieldarstellung Frontend (inkrement 1) & Entwicklungsvorgabe (inkrement 2) |
 | **IDE** | VS Code / Android Studio. |
-| **AI Support** | GitHub Copilot / ChatGPT für Boilerplate-Code und Refactoring (Effizienzsteigerung). |
+| **AI Support** | GitHub Copilot für Boilerplate-Code und Refactoring (Effizienzsteigerung), Google Gemini zum regelmäßigen Austausch zu Entwicklungsentscheidungen, Formulierung von User Stories, Allgemeine Diskussion zu Fragestellungen und Vorschlägen. |
 
 ## ⚠️ Risiken & Constraints
 *   **Zeit:** 40h sind extrem knapp. Fokus liegt strikt auf Frontend-Logik.
