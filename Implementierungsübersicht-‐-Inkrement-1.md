@@ -1,7 +1,7 @@
 # 📦 Inkrement 1: Discovery & Proof of Concept
 
 > **Ziel:** Validierung der Produktvision und technisches Setup. Fokus auf Requirements Engineering und visuellem Konzept ("Lovable" Prototype).
-> **Zeitraum:** Erste 5-8 Stunden.
+> **Zeitraum:** Erste 5-10 Stunden.
 
 ## Allgemein
 *   Einrichtung des GitHub Repositories inklusive Wiki-Struktur.
