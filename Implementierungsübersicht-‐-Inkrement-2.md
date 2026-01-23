@@ -18,7 +18,6 @@ Basierend auf den validierten Ergebnissen und dem Klick-Prototyp aus Inkrement 1
 
 ### Allgemein & User Experience
 *   **Design-Adaption:** Die gesamte Benutzeroberfläche wurde vom KI-generierten Mockup adaptiert und in Flutter umgesetzt.
-*   **Dark & Light Mode:** Die App unterstützt vollumfänglich Light- und Dark-Mode. Dabei wird initial die Systemeinstellung des Geräts verwendet, kann aber in den Einstellungen manuell angepasst werden.
 *   **Navigation:** Eine intuitive Bottom-Navigation-Bar ermöglicht den schnellen und flüssigen Wechsel zwischen den Hauptbereichen (Home/Shuffle, Manifest, Memories).
 *   **Persistenz:** Alle Daten (Träume, Manifeste, Kategorien) werden lokal und persistent in einer **Hive-Datenbank** gespeichert, was eine vollständige Offline-Nutzung gewährleistet.
 *   **UX & Feedback:**
