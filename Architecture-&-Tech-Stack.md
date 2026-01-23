@@ -58,8 +58,7 @@ lib/
     └── app_theme.dart           # Global Styles & Gradients
 ```text
 
-🛠 Tools & Workflow (Final)
----------------------------
+## 🛠 Tools & Workflow (Final)
 
 Der Einsatz von KI und modernen Design-Tools war maßgeblich für die Einhaltung der Timebox und die Qualität des MVP.
 
@@ -72,8 +71,7 @@ Der Einsatz von KI und modernen Design-Tools war maßgeblich für die Einhaltung
 | **Google Gemini** | "Product Owner Assistant": Formulierung von User Stories, Architekturentscheidungen und Dokumentation |
 | **GitHub Copilot** | "Pair Programmer": Boilerplate-Code (Hive Adapters), Refactoring und Bugfixing |
 
-⚠️ Constraints & Future Roadmap
--------------------------------
+## ⚠️ Constraints & Future Roadmap
 
 Folgende Features wurden im Rahmen des 40h-Budgets bewusst als **Out of Scope** definiert, stellen aber potenzielle Erweiterungen dar:
 
