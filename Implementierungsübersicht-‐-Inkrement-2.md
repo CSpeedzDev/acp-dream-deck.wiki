@@ -26,8 +26,7 @@ Basierend auf den validierten Ergebnissen und dem Klick-Prototyp aus Inkrement 1
     *   **Sicherheitsabfragen:** Vor destruktiven Aktionen (z.B. endgültiges Löschen eines Traums) werden Bestätigungsdialoge angezeigt.
 
 ### Aspirationen (Träume)
-Die Hauptkomponente in Form von Karten. 
-Es gibt einen dedizierten Tab ("Dreams"), in dem alle erfassten Aspirationen übersichtlich verwaltet werden können.
+Die Hauptkomponente in Form von Karten. Sie verkörpern Ideen bzw. Träume, welche vom Nutzer schon immer mal angegangen werden wollten, aber sonst immer in Vergessenheit geraten wären.
 
 **Aspirationen haben folgende Eigenschaften:**
 *   **Titel:** Eine prägnante Bezeichnung des Traums.
