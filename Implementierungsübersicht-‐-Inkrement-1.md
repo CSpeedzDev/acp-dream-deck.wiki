@@ -9,7 +9,7 @@
 *   Definition der Zielgruppen-Personas (Lea & Alex).
 
 ## Konzept & Architektur
-Es wurde kein produktiver Code geschrieben, sondern ein "Wegwerf-Prototyp" zur visuellen Validierung erstellt sowie das technische Fundament geplant.
+Es wurde kein produktiver Code geschrieben, sondern ein "wegwerf" Klick-Prototyp zur visuellen Validierung erstellt sowie das technische Fundament geplant.
 
 ### Artefakte
 *   **Product Vision Board:** Finalisiert und im Wiki dokumentiert.
